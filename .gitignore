@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+.cache/
+work/
+output/
+*.sqlite*
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.HEIC
+*.bin
+*.npy
+*.jsonl
